@@ -101,5 +101,37 @@
     "note": "shipped app for move club"
    }
   ]
+ },
+ "my_poc": {
+  "sha": "135dd07cf51722b2109bcdac518f7088ac65d95a",
+  "entry": "module_09/app.md",
+  "files": [
+   "module_09/app.md",
+   "module_09/first_feature.md",
+   "module_08/app.md",
+   "module_08/welcome.md",
+   "module_08/zim.yaml",
+   "module_08/pitch.yaml",
+   "module_08/map.md",
+   "module_08/features.yaml",
+   "module_01/cv.md"
+  ],
+  "by": "theringj",
+  "engine": "67bc480",
+  "at": "2026-12-11T04:43:57.291Z",
+  "history": [
+   {
+    "sha": "135dd07cf51722b2109bcdac518f7088ac65d95a",
+    "at": "2026-12-11T04:43:57.291Z",
+    "entry": "module_09/app.md",
+    "engine": "67bc480",
+    "parts": [
+     "runner",
+     "tabs"
+    ],
+    "todo": 0,
+    "note": "Workout POC"
+   }
+  ]
  }
 }
