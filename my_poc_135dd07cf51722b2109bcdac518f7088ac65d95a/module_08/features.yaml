@@ -1,0 +1,28 @@
+- tech_note: 'comment: Core scheduling needed, UI must stay simple.; advice: Use time picker linked to workout list.; risk: Conflicting slots may cause double‑booking errors.'
+  i_want: Pick a workout and a time slot for the 40 minutes
+  value_why: Enables core scheduling, essential for workout flow.
+  headline: Select workout slot
+  as_a: Night-Shift Engineer
+  so_that: Dev picks a style of workout and a time slot.
+  business_value: 28
+  effort: 2
+  effort_why: Core scheduling matches workout pick request.
+- tech_note: 'comment: AI adds personalization, boosting engagement.; advice: Integrate lightweight model, cache results for offline use.; risk: Model bias may suggest inappropriate intensity.'
+  i_want: 🤖 Our AI suggests a run, swim, bike, or gym workout for my 40 minutes and energy level
+  value_why: Personalized plans boost engagement, but bias risk lowers confidence.
+  headline: AI workout recommendation
+  as_a: Night-Shift Engineer
+  so_that: Dev starts the workout that matches the amount of energy he has left
+  business_value: 42
+  effort: 8
+  effort_why: AI adds personalization, boosting engagement with moderate complexity
+  feature: feature_01
+- tech_note: 'comment: Reminders improve adherence, keep users on schedule.; advice: Schedule local push notifications aligned with shift calendar.; risk: Too many alerts may annoy, causing opt‑out.'
+  i_want: 👤 A reminder is send before each break with a recommended workout
+  value_why: Push alerts improve adherence; over‑messaging may cause opt‑out.
+  headline: Break reminder
+  as_a: Night-Shift Engineer
+  so_that: Dev does not skip a day because the app keeps him on track for each break
+  business_value: 22
+  effort: 1
+  effort_why: Push alerts keep schedule, improve adherence, minimal implementation.
